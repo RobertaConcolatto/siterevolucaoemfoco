@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>História em Foco</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/index.css">
+
+</head>
+<style>
+  .container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+  }
+
+  .card {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+  }
+
+  .card img {
+    width: 100%;
+    border-radius: 6px;
+  }
+
+  .bio {
+    display: none;
+    margin-top: 10px;
+    color: #444;
+  }
+
+  button {
+    margin-top: 10px;
+    padding: 5px 10px;
+    cursor: pointer;
+    border: none;
+    background-color: #7a0c0c;
+    color: white;
+    border-radius: 10px;
+  }
+
+  .teste button:hover {
+    background-color: #5c0909;
+  }
+
+  @media (max-width: 768px) {
+    .card {
+      width: 48%;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .card {
+      width: 100%;
+    }
+  }
+</style>
+
+<body>
+  <header>
+    <h1>Revolta do Cangaço</h1>
+
+    <nav class="navbar bg-dark navbar-expand-lg bg-body-tertiary" data-bs-theme="dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">História em Foco</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText"
+          aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarText">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link " href="index.html">Página Inicial</a>
+            </li>
+            <li class="nav-item ">
+              <a class="nav-link " href="contexto.html">Contexto e
+                Desenvolvimento</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="lideranca.html">Linderança e
+                Consequências</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="referencias.html">Referências e Créditos</a>
+            </li>
+          </ul>
+          <span class="navbar-text">
+            Trabalho - Desenvolvimento Web e História
+          </span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <div class="col-9" style="margin: auto;">
+    <h2>Linderança e Consequências</h2>
+    <div class="teste">
+      <div class="row">
+        <!-- Pessoa 1 -->
+        <div class="card col-md-5">
+          <h3> Lampião (Virgulino Ferreira)</h3>
+          <img src="img/lampiao.jpg" alt="">
+          <button onclick="verBiografia(this)">Ver Biografia</button>
+          <p class="bio">Lampião (Virgulino Ferreira), nasceu em Vila Bela, atual cidade de Serra Talhada, no Sertão de
+            Pernambuco, no dia 7 de julho de 1897, em uma família de lavradores e criadores e morreu em 1938. Era o
+            terceiro filho de uma família de sete irmãos, sabia ler e escrever e ajudava na pequena fazenda do pai
+            cuidando dos animais.O mais famoso cangaceiro ficou conhecido por "Rei do Cangaço", andava em bando e
+            cometia crimes motivados por vingança, revolta e disputa de terra, espalhando o medo por onde passava.</p>
+        </div>
+
+        <!-- Pessoa 2 -->
+        <div class="card col-md-5">
+          <h3>Maria Bonita (Maria Gomes de Oliveira)</h3>
+          <img src="img/maria.jpg" alt="">
+          <button onclick="verBiografia(this)">Ver Biografia</button>
+          <p class="bio">Maria Gomes de Oliveira, conhecida como Maria Bonita, nasceu numa pequena fazenda no povoado de
+            Malhada da Caiçara, município da Glória, atual cidade de Paulo Afonso, na Bahia, no dia 8 de março de 1911.
+            Filha dos pequenos lavradores José Gomes de Oliveira e Maria Joaquina Conceição Oliveira, com 15 anos foi
+            obrigada a se casar com o sapateiro José Miguel da Silva, mas as brigas eram constantes e o casamento não
+            deu certo. Depois de cada briga, Maria Bonita buscou abrigo na casa dos pais. Em 1928 resolveu se separar do
+            marido em uma época em que a separação era algo inaceitável. Em 1929, morando na casa dos pais, conheceu
+            Lampião e chamou a atenção do cangaceiro. </p>
+        </div>
+      </div>
+
+      <div class="row">
+        <!-- Pessoa 3 -->
+        <div class="card col-md-5">
+          <h3>Lucas Evangelista (Lucas da Feira)</h3>
+          <img src="img/lucas.jpg" alt="">
+          <button onclick="verBiografia(this)">Ver Biografia</button>
+          <p class="bio">Lucas Evangelista dos Santos, ou Lucas da Feira, como seria conhecido mais tarde, nasceu
+            escravo na fazenda Saco de Limão, próximo ao distrito de São José. Com 21 anos, ele se rebelou contra o
+            sistema da época e fugiu, tornando-se símbolo da luta escravagista. Analfabeto, perseguido pela cor da pele,
+            não havia muitas oportunidades além de ser resistência. Sua luta tomou um sentido social e outros escravos
+            fugitivos viram nele um líder, a salvação. Lucas e o seu bando se tornaram um problema para os fazendeiros.
+            Foi perseguido e seus companheiros foram presos, mortos e espancados até que, por fim, o mesmo foi entregue
+            por seu compadre Cazumbá, que delatou seu esconderijo. Devido a um tiro dado pelo agora ex-amigo, Lucas
+            perde um braço mas ainda consegue escapar. São dias escondidos no fundo da Fazenda Tapera, até que é
+            encontrado e preso. No dia 25 de setembro de 1849, Lucas Evangelista é enforcado em praça pública.</p>
+        </div>
+
+        <!-- Pessoa 1 -->
+        <div class="card col-md-5">
+          <h3>Corisco (Cristino Gomes da Silva Cleto)</h3>
+          <img src="img/corisco.jpg" alt="">
+          <button onclick="verBiografia(this)">Ver Biografia</button>
+          <p class="bio">Cristino Gomes da Silva Cleto, mais conhecido como Corisco ou Diabo Louro, nasceu no dia 10 de
+            Agosto de 1907 na cidade de Água Branca em Alagoas. Foi criado em uma fazenda e desde pequeno mostrava
+            tamanha agressividade. Quando havia apenas 17 anos de idade, foi condenado a 15 anos de prisao por
+            assassinato de uma jovem, em 1926, fugiu da cadeia. Viveu à margem do Sertão, assim conheceu Lampião.
+            Corisco chegou a abandonar o grupo, porém retornou e seguiu até o dia de sua morte.
+            <br>Corisco criou seu próprio grupo e passou a exercer o tão sonhado cargo de líder. O Diabo Louro (Corisco)
+            espalhou medo pelo Sertão Nordestino, deixando um grande rastro de violência. Quando chegou em Belém de São
+            Francisco, em Pernambuco, conheceu a sua mulher, Sérgia Ribeiro da Silva (Dadá), onde a abordou e estuprou,
+            e depois a raptou. Dadá tinha apenas 13 anos quando foi sequestrada, Corisco arrancou a fazenda de seus
+            pais.
+            <br>Juntos, os dois passaram a ser conhecidos como os mais brutais do sertão, ficando atrás apenas do
+            Lampião e sua esposa, Maria Bonita. Com o tempo Dadá ensinou Corisco a ser mais piedoso, se tornando uma
+            história de amor, ele ensinou Dadá a ler e escrever entre as mudanças dos acampamentos.
+            <br>Tiveram um filho chamado de Josafá, porém o menino foi dado a uma família de fazendeiros. Corisco morreu
+            apenas dois anos depois de Lampião.
+          </p>
+        </div>
+      </div>
+      <div class="pdesfecho col-10">
+        <h3>Desfecho e consequências para o Brasil ou para a região que ocorreu o conflito</h3>
+      <p> Apesar de seu caráter regional, o cangaço também recebia atenção nacional. Na Assembleia Constituinte de 1934,
+        houve debates de se incluir o combate ao cangaço na nova Constituição, por iniciativa de deputados nordestinos.
+        A ideia não vingou. Parlamentares também pediam ao governo federal ajuda com recursos (verbas e tropas). Eram
+        comuns lendas e mentiras sobre o paradeiro, os feitos ou a morte de cangaceiros. Justamente pela importância que
+        Lampião tinha, a morte dele, de Maria Bonita e de outros nove integrantes do grupo, em julho de 1938,
+        representou o fim simbólico do cangaço. Eles foram emboscados pelas forças policiais numa fazenda no atual
+        município de Poço Redondo, no sertão de Sergipe. Os cangaceiros foram decapitados e tiveram as cabeças expostas
+        nas ruas da vizinha Piranhas, Alagoas, uma prática comum no combate ao cangaço. O episódio rendeu uma das fotos
+        mais emblemáticas do período. As cabeças foram levadas a diversas cidades. Após décadas de exposição pública,
+        principalmente em Salvador, eles foram sepultados em 1969.
+
+      </p>
+      </div>
+      
+    </div>
+
+  </div>
+
+  </div>
+
+  <footer class="py-3 my-4 bg-dark">
+    <ul class="nav justify-content-center border-bottom pb-3 mb-3">
+      <li class="nav-item"><a style="color: white;" href="index.html" class="nav-link px-2 ">Página Inicial</a>
+      </li>
+      <li class="nav-item"><a style="color: white;" href="contexto.html" class="nav-link px-2 ">Contexto e
+          Desenvolvimento</a></li>
+      <li class="nav-item"><a style="color: white;" href="lideranca.html" class="nav-link px-2 ">Linderança e
+          Consequências</a></li>
+      <li class="nav-item"><a style="color: white;" href="referencias.html" class="nav-link px-2 ">Referências e
+          Créditos</a></li>
+    </ul>
+    <p style="color: white;" class="text-center">História em Foco</p>
+  </footer>
+  <script src="js/script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+
+</body>
+
+</html>
